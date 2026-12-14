@@ -93038,5 +93038,25 @@
     "notion_last_edited_time": "2026-12-13T05:33:00.000Z",
     "splits": [],
     "streak": 1
+  },
+  {
+    "run_id": 1797156848000,
+    "name": "Ninebot 2026-12-13 18:14:08 - 2.3km",
+    "type": "Ninebot",
+    "start_date": "2026-12-13 10:14:08+00:00",
+    "start_date_local": "2026-12-13 18:14:08",
+    "distance": 2300.0,
+    "moving_time": "0:12:05",
+    "average_heartrate": null,
+    "max_heartrate": null,
+    "calories": null,
+    "average_speed": 3.1724137931034484,
+    "location_country": "",
+    "summary_polyline": "stwsFyn{dUhAIpAQpAQpAKbAHJzAX`EJ~AJjBJnBFhBHhBLtBFfBHtBH~ADnBFfBLpBHfBTfBJdBL|AJpBF`BLrBFfBFjBXhBn@hAlAi@lAi@`Bi@l@fAj@tAx@r@^|ALfBq@b@aA`@gALy@l@",
+    "source": "notion-ninebot",
+    "notion_page_id": "43586019-c92c-8153-ad57-d5a7c7c33867",
+    "notion_last_edited_time": "2026-12-13T18:55:00.000Z",
+    "splits": [],
+    "streak": 1
   }
 ]
