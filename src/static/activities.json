@@ -93158,5 +93158,25 @@
     "notion_last_edited_time": "2026-12-16T06:55:00.000Z",
     "splits": [],
     "streak": 4
+  },
+  {
+    "run_id": 1797417841000,
+    "name": "Ninebot 2026-12-16 18:44:01 - 10.7km",
+    "type": "Ninebot",
+    "start_date": "2026-12-16 10:44:01+00:00",
+    "start_date_local": "2026-12-16 18:44:01",
+    "distance": 10700.0,
+    "moving_time": "0:24:57",
+    "average_heartrate": null,
+    "max_heartrate": null,
+    "calories": null,
+    "average_speed": 7.147628590514362,
+    "location_country": "",
+    "summary_polyline": "{wksFqyydUv@k@c@{@mAh@qAh@oAl@qAj@mAN[{A[mB]oBYqB]sBuA_@kAl@mAn@mAp@kAt@kAx@qAj@mAj@mAj@kAh@mAf@uAl@wAl@uAn@oAh@sAl@qAj@eAb@iAj@oAh@_Br@oAh@sA@{@mAsAQsAf@qAp@mAr@qAp@qAn@eAdAi@dBUrBw@`BoAr@qAh@qAh@qAh@qAh@sAj@sAh@sAj@sAh@sAh@qAl@oAl@qAn@iAf@y@{@}@o@qAj@sAn@sAn@qAp@sAp@qAp@sAl@sAp@qAp@sAp@sAl@uAj@uAh@wAh@sAn@qAl@qAn@sAn@qAn@sAn@sAl@sAr@qAl@uAn@qAn@qAn@oAr@oA|@kA`AkA`AiA~@iA`AkA~@kAz@mAz@oAx@oAz@mA|@gAfAaApAaApAaApAcApA_ApAaApAy@xAu@~Aw@zAs@~Ay@zA{@xA{@xAy@zA{@xA}@tA}@rA}@tA{@tA{@tAw@vA_AvAgAnA}@Na@cBc@iBa@oBa@mBc@kBc@gBa@mB]iB[yAa@cCa@sBa@uBg@oB[qB[eBc@kBa@eBc@eBg@gBi@_Bi@eBq@gBo@eBm@eBi@iBa@mB[mB[mB[wBM}AM{A]eDMu@OaBYoBSiCQeBa@mBO_BTkBF}AQmBSoBUqB]iBSkB[mB_@iBcAy@kBz@oAr@qAf@oAl@gAx@CvAh@vB^bBZvAb@rB}@r@kAj@kAj@oAh@sA\\y@?MJg@B",
+    "source": "notion-ninebot",
+    "notion_page_id": "43886019-c92c-81ea-ae6f-e14efeb9b381",
+    "notion_last_edited_time": "2026-12-16T15:11:00.000Z",
+    "splits": [],
+    "streak": 4
   }
 ]
