@@ -12670,5 +12670,21 @@
     "respiration_range": "",
     "source": "notion-keep-sleep",
     "notion_last_edited_time": "2026-12-16T13:03:00.000Z"
+  },
+  {
+    "sleep_id": "43986019-c92c-8125-a826-ebcdedfe8839",
+    "name": "2026-12-17",
+    "date": "2026-12-17",
+    "sleep_start": "2026-12-16 23:38:00",
+    "sleep_end": "2026-12-17 06:45:00",
+    "sleep_minutes": 346,
+    "bed_minutes": 427,
+    "deep_sleep_ratio": 0.110328638498,
+    "light_sleep_ratio": 0.600938967136,
+    "rem_sleep_ratio": 0.103286384977,
+    "awake_count": 13,
+    "respiration_range": "",
+    "source": "notion-keep-sleep",
+    "notion_last_edited_time": "2026-12-17T07:57:00.000Z"
   }
 ]
